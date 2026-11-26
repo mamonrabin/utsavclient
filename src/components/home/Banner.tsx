@@ -311,7 +311,7 @@ const Banner = () => {
 
         {/* CTA */}
         <Link
-          href="/shop"
+          href="/collections/all"
           className="group mt-7 inline-flex items-center gap-8 rounded-full bg-[#321C16] px-7 py-4 text-xs font-semibold text-white shadow-lg shadow-[#321C16]/10 transition-all duration-300 hover:bg-[#BB791F] sm:text-sm"
         >
           <span>Shop the {activeFestival} edit</span>

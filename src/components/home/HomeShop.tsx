@@ -29,7 +29,7 @@ const HomeShop = () => {
         {/* View All */}
         <div className="mt-14 flex justify-center">
           <Link
-            href="/shop"
+            href="/collections/all"
             className="border border-[#3B1118] px-8 py-3 text-[10px] font-semibold uppercase tracking-[0.18em] text-[#3B1118] transition-all duration-300 hover:bg-[#3B1118] hover:text-white"
           >
             Explore All Products

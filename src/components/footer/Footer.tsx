@@ -119,7 +119,7 @@ const Footer = () => {
               <ul className="space-y-3">
                 <li>
                   <Link
-                    href="/search"
+                    href="#"
                     className="text-sm text-[#D9C2A7] transition-colors hover:text-white"
                   >
                     Search
@@ -127,7 +127,7 @@ const Footer = () => {
                 </li>
                 <li>
                   <Link
-                    href="/contact"
+                    href="#"
                     className="text-sm text-[#D9C2A7] transition-colors hover:text-white"
                   >
                     Contact us

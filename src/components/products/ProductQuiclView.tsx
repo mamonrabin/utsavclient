@@ -56,7 +56,7 @@ const ProductQuiclView = () => {
 
       <SheetContent
         side="right"
-        className="w-full overflow-y-auto border-none bg-[#FAF4E9] p-0 sm:max-w-[560px]! w-full!"
+        className="w-full z-[999] overflow-y-auto border-none bg-[#FAF4E9] p-0 sm:max-w-[560px]! w-full!"
       >
         <div className="pt-12 md:px-12 px-6">
           {/* Product Image */}

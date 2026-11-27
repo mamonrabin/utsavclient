@@ -107,7 +107,7 @@ const MobileNav = () => {
 
             {/* WhatsApp Button */}
             <Link
-              href="https://wa.me/910000000000?text=Hi%21+I+have+a+question+about+your+outfits."
+              href="https://wa.me/01746770324?text=Hi%21+I+have+a+question+about+your+outfits."
               target="_blank"
               rel="noopener noreferrer"
               className="mt-4 inline-flex items-center gap-3 rounded-full bg-[#168447] px-5 py-3 text-[13px] font-medium text-white transition-colors hover:bg-[#116D39]"
@@ -120,7 +120,7 @@ const MobileNav = () => {
             <div className="mt-8 flex items-center gap-7">
               <SheetClose>
                 <Link
-                  href="/search"
+                  href="#"
                   className="flex items-center gap-2 text-[11px] font-medium uppercase tracking-[1.5px] text-[#C5AA9B] hover:text-white"
                 >
                   <Search size={14} />
@@ -130,7 +130,7 @@ const MobileNav = () => {
 
               <SheetClose>
                 <Link
-                  href="/account"
+                  href="/account/login"
                   className="flex items-center gap-2 text-[11px] font-medium uppercase tracking-[1.5px] text-[#C5AA9B] hover:text-white"
                 >
                   <UserRound size={14} />

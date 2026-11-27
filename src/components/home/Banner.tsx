@@ -422,7 +422,7 @@ const Banner = () => {
             </div>
 
             <Link
-              href="/shop"
+              href="#"
               className="mt-4 flex items-center justify-between rounded-[3px] bg-[#321C16] px-4 py-3 text-[10px] font-semibold uppercase tracking-wider text-white"
             >
               <span className="flex items-center gap-2">

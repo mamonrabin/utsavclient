@@ -129,7 +129,7 @@ const BannerProductDetails = ({
 
       {/* Add to bag */}
       <Link
-        href="/shop"
+        href="#"
         className="mt-6 flex w-full items-center justify-between rounded-[3px] bg-[#321C16] px-4 py-3.5 text-[11px] font-semibold uppercase tracking-[1px] text-white transition hover:bg-[#A56A27]"
       >
         <span className="flex items-center gap-2">
